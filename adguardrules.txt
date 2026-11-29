@@ -1,0 +1,105 @@
+! Title: App Privacy Report – Unknown-Owner Trackers
+! Description: Ad, analytics, telemetry and email-tracking domains that iOS App Privacy Report listed without an identified owner. Built from one device's report, cross-checked against HaGeZi Pro and the AdGuard DNS filter, then hand-reviewed.
+! Version: 2026.11.29
+! Last modified: 2026-11-29T00:00:00Z
+! Expires: 7 days (update frequency)
+! Syntax: AdGuard
+!
+! ------------------------------------------------------------
+! Ads and ad SDKs
+! ------------------------------------------------------------
+||app-ads-services.com^
+||googlesyndication.com^
+||adtrafficquality.google^
+||adsninja.ca^
+||tags.pw.adn.cloud^
+||static.ads.brave.com^
+||arc.msn.com^
+||monolexi.com^
+||fbot.me^
+||sli.join1440.com^
+!
+! ------------------------------------------------------------
+! Analytics, attribution, A/B testing and tag managers
+! ------------------------------------------------------------
+||app-analytics-services.com^
+||appsflyersdk.com^
+||branch.io^
+||sdk.iad-05.braze.com^
+||api.eu.iterable.com^
+||i.posthog.com^
+||clarity.ms^
+||demdex.net^
+||assets.adobedtm.com^
+||tags.tiqcdn.com^
+||cdn.optimizely.com^
+||connect.facebook.net^
+||hs-scripts.com^
+||getelevar.com^
+||attn.tv^
+||breinify.com^
+||listtrac.com^
+||siteintercept.qualtrics.com^
+||int-widget-events.kenect.com^
+||rum.hlx.page^
+||dap.digitalgov.gov^
+||collector.github.com^
+||growth-pa.googleapis.com^
+||c.bing.com^
+||fls-na.amazon.com^
+||unagi-na.amazon.com^
+||data.tm-awx.com^
+||dd.reuters.com^
+||frfge.bonobos.com^
+||analytics.chase.com^
+||measure.chase.com^
+||da.usaa.com^
+||tags.usaa.com^
+||tms.usaa.com^
+||analytics.sonos.com^
+||msmetrics.ws.sonos.com^
+||usablenet.com^
+||d16u4nxze4xw1c.cloudfront.net^
+!
+! ------------------------------------------------------------
+! Device fingerprinting
+! ------------------------------------------------------------
+||fpjs.io^
+||techlab-cdn.com^
+!
+! ------------------------------------------------------------
+! Crash reporting, logging and telemetry
+! ------------------------------------------------------------
+||ingest.us.sentry.io^
+||sentry.actions.work^
+||otlp.bugsnag.com^
+||browser-intake-us5-datadoghq.com^
+||datadog.pool.ntp.org^
+||firebaselogging.googleapis.com^
+||w3-reporting.reddit.com^
+||api.axiom.co^
+||mobile.events.data.microsoft.com^
+||otlp-http-production.shopifysvc.com^
+||csp.withgoogle.com^
+||csp.microsoft.com^
+!
+! ------------------------------------------------------------
+! Apple telemetry and experiments
+! ------------------------------------------------------------
+||metrics.icloud.com^
+||notes-analytics-events.apple.com^
+||securemvt.apple.com^
+||experiments.apple.com^
+||xp.apple.com^
+!
+! ------------------------------------------------------------
+! Email open pixels and click tracking
+! Note: blocking these also breaks tracked links inside those emails.
+! ------------------------------------------------------------
+||awstrack.me^
+||klclick.com^
+||rs6.net^
+||t.paypal.com^
+||tracksg.doordash.com^
+||mailtrackemailout1.namecheap.com^
+||mktg.namecheap.com^
